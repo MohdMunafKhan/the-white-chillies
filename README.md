@@ -41,7 +41,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: React JS, React Router
 - **Styling**: Tailwind CSS, Custom CSS

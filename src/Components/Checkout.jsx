@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../App.css';
-import restaurantImage from '../assets/main-logo-2.jpg';
+import restaurantImage from '../assets/main-logo.jpg';
 
 const Checkout = () => {
     const navigate = useNavigate();
